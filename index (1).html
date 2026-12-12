@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0f">
+  <meta name="description" content="404 — ванильное выживание с собственными механиками.">
+  <title>404 — Minecraft Server</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="404 — на главную"><span class="brand-mark">404</span><span class="brand-caption">MINECRAFT SERVER</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">О сервере</a><a href="#features">Особенности</a><a href="#join">Как играть</a>
+      <a class="nav-discord" href="https://discord.gg/DWYPZgDcCS" target="_blank" rel="noreferrer">Discord ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> MINECRAFT • SURVIVAL</div>
+        <h1>ТВОЁ ВЫЖИВАНИЕ.<br><span>ТВОИ ПРАВИЛА.</span></h1>
+        <p class="hero-copy">Классический Minecraft, дополненный собственными механиками, предметами и возможностями. Исследуй мир и создавай свою историю.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#join">Начать играть <span>↗</span></a>
+          <a class="button button-ghost" href="#about">Узнать о сервере</a>
+        </div>
+        <div class="hero-meta"><span>JAVA + BEDROCK</span><i></i><span>ВЫЖИВАНИЕ</span><i></i><span>ПРОЕКТ 404</span></div>
+      </div>
+      <div class="hero-art" aria-label="Декоративная иллюстрация Minecraft">
+        <div class="art-glow"></div>
+        <div class="art-frame"><div class="art-label">404 / WORLD</div><div class="pixel-sun"></div>
+          <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+          <div class="ground"></div><div class="art-coords">BUILD YOUR WORLD<br><b>NO LIMITS.</b></div>
+        </div>
+        <div class="floating-tag"><span class="tag-dot"></span> YOUR WORLD AWAITS</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Особенности"><div>VANILLA SURVIVAL <b>✳</b> OWN MECHANICS <b>✳</b> JAVA & BEDROCK <b>✳</b> YOUR ADVENTURE <b>✳</b> VANILLA SURVIVAL <b>✳</b></div></section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / О ПРОЕКТЕ</div>
+      <div class="section-grid"><h2>ЗНАКОМЫЙ<br>МИР. <span>НОВЫЙ<br>ОПЫТ.</span></h2>
+        <div class="section-description"><p>404 — сервер выживания, в котором основа Minecraft остаётся знакомой. Мы развиваем её собственными системами, полезными предметами и механиками, которые дополняют игру, а не перегружают её.</p><p class="muted">Собирай ресурсы, исследуй окружение, развивайся и находи собственный путь.</p></div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-kicker">02 / ЧТО ВНУТРИ</div>
+      <div class="section-heading"><h2>БОЛЬШЕ, ЧЕМ<br><span>ОБЫЧНОЕ ВЫЖИВАНИЕ.</span></h2><p>Собственные возможности, встроенные в привычный мир Minecraft.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-number">01</div><div class="feature-icon">⌘</div><h3>СВОИ МЕХАНИКИ</h3><p>Уникальные системы и интерактивные возможности, созданные специально для 404.</p><span class="card-line"></span></article>
+        <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon">◇</div><h3>НОВЫЕ ПРЕДМЕТЫ</h3><p>Особые инструменты, снаряжение и предметы для приключений.</p><span class="card-line"></span></article>
+        <article class="feature-card"><div class="feature-number">03</div><div class="feature-icon">▦</div><h3>СВОЙ МИР</h3><p>Исследуй, строй, добывай ресурсы и развивай собственную историю.</p><span class="card-line"></span></article>
+      </div>
+    </section>
+
+    <section class="join-section" id="join">
+      <div class="join-orb"></div><div class="section-kicker">03 / ПРИСОЕДИНЯЙСЯ</div>
+      <div class="join-content"><h2>ТВОЯ ИСТОРИЯ<br><span>НАЧИНАЕТСЯ ЗДЕСЬ.</span></h2><p>Подключайся с Java или Bedrock и отправляйся исследовать мир 404.</p>
+        <div class="server-address"><div><small>JAVA EDITION · АДРЕС</small><strong id="serverAddress">mc404.mcsh.gg</strong></div><button id="copyIp" class="copy-button">Копировать <span>▣</span></button></div>
+        <div class="server-address bedrock-address"><div><small>BEDROCK EDITION · IP И ПОРТ</small><strong id="bedrockAddress">57.128.140.198:10694</strong></div><button id="copyBedrock" class="copy-button">Копировать <span>▣</span></button></div>
+        <div class="connection-note"><span>JAVA</span><span>BEDROCK</span><span>ЕДИНЫЙ МИР</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">404</span><span class="brand-caption">MINECRAFT SERVER</span></a><span class="footer-note">НЕ ПРОСТО ВЫЖИВАНИЕ. ЭТО 404.</span><span class="copyright">© 2026 404 PROJECT</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Адрес скопирован</div>
+  <script src="script.js"></script>
+</body>
+</html>
